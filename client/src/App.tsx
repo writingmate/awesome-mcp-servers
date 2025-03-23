@@ -8,6 +8,7 @@ import Category from "@/pages/category";
 import ClaudeMcpGuide from "@/pages/claude-mcp-guide";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import WritingMateBanner from "@/components/WritingMateBanner";
 import { ServerModal } from "@/components/ServerModal";
 import { useState } from "react";
 import { Server } from "@shared/schema";
@@ -28,6 +29,7 @@ function Router() {
 
   return (
     <div className="min-h-screen flex flex-col bg-gray-50">
+      <WritingMateBanner />
       <Header />
       <main className="flex-grow container mx-auto px-4 py-6">
         <Switch>
