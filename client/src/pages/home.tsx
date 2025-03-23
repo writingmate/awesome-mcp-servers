@@ -58,8 +58,9 @@ export default function Home({ openServerModal }: HomeProps) {
   return (
     <>
       <Seo
-        title="MCP Server Directory | Find and Compare MCP Servers"
-        description="Discover the best MCP servers for AI applications. Our MCP server directory helps you find, compare and choose the perfect Model Context Protocol server for your needs."
+        title="MCP Server Directory | Find and Compare Model Context Protocol Servers"
+        description="Discover the best MCP servers for AI applications. Our curated directory helps you find, compare and choose the perfect Model Context Protocol server implementation for your AI needs."
+        canonicalUrl="https://awesomemcpserver.com"
       />
       
       <div className="flex flex-col md:flex-row">
@@ -155,8 +156,8 @@ export default function Home({ openServerModal }: HomeProps) {
             </div>
           ) : (
             <div className="bg-white rounded-lg shadow-sm p-6 text-center">
-              <h3 className="text-lg font-medium text-gray-700">No servers found</h3>
-              <p className="text-gray-600">Try adjusting your search or filters</p>
+              <h3 className="text-lg font-medium text-gray-700">No MCP Servers Found</h3>
+              <p className="text-gray-600">Try adjusting your search or filters to discover compatible MCP server implementations</p>
             </div>
           )}
 

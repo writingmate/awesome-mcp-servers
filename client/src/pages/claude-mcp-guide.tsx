@@ -7,8 +7,9 @@ export default function ClaudeMcpGuide() {
   return (
     <>
       <Seo 
-        title="How to Install MCP in Claude | MCP Directory"
-        description="A step-by-step guide on how to install and use Model Context Protocol (MCP) with Claude AI assistant. Learn how to enhance Claude with external tools and capabilities."
+        title="How to Install and Configure MCP Servers for Claude | Ultimate Guide"
+        description="Complete step-by-step guide on how to install, configure and use Model Context Protocol (MCP) servers with Claude AI. Learn how to enhance Claude with powerful MCP server integrations."
+        canonicalUrl="https://awesomemcpserver.com/claude-mcp-guide"
       />
       
       <div className="container mx-auto px-4 py-8">
@@ -19,7 +20,7 @@ export default function ClaudeMcpGuide() {
         </div>
         
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-3xl md:text-4xl font-bold mb-6">Installing MCP Servers with Claude</h1>
+          <h1 className="text-3xl md:text-4xl font-bold mb-6">Ultimate Guide to Installing MCP Servers with Claude</h1>
           
           <div className="bg-blue-50 border-l-4 border-blue-500 p-4 mb-8">
             <div className="flex">
@@ -38,7 +39,7 @@ export default function ClaudeMcpGuide() {
             <h2>What are MCP Servers for Claude?</h2>
             <p>
               Model Context Protocol (MCP) servers allow Claude to connect with external tools and access local resources on your device. 
-              These specialized MCP server implementations enhance Claude's capabilities by enabling it to:
+              These specialized MCP server implementations enhance Claude's capabilities by extending its functionality through standardized interfaces. With the right MCP server, Claude can:
             </p>
             
             <ul>
