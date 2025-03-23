@@ -50,16 +50,16 @@ export default function Home({ openServerModal }: HomeProps) {
     : activeCategory.split("-").map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
   
   const categoryDescription = activeCategory === "all"
-    ? "Showing all available MCP servers across all categories."
+    ? "Showing all available MCP servers across all categories. Browse our complete MCP server collection below."
     : filteredServers.length > 0
-      ? `Showing ${filteredServers.length} ${categoryTitle} servers.`
-      : "No servers found in this category.";
+      ? `Showing ${filteredServers.length} ${categoryTitle} MCP servers optimized for ${categoryTitle.toLowerCase()} operations.`
+      : "No MCP servers found in this category. Try another category or check back later for new MCP servers.";
 
   return (
     <>
       <Seo
-        title="MCP Directory - Model Context Protocol Servers"
-        description="A comprehensive directory of Model Context Protocol (MCP) servers for AI model integrations and extensions."
+        title="MCP Server Directory | Find and Compare MCP Servers"
+        description="Discover the best MCP servers for AI applications. Our MCP server directory helps you find, compare and choose the perfect Model Context Protocol server for your needs."
       />
       
       <div className="flex flex-col md:flex-row">
@@ -72,9 +72,9 @@ export default function Home({ openServerModal }: HomeProps) {
         {/* Main Content */}
         <div className="flex-1">
           <div className="bg-white rounded-lg shadow-sm p-6 mb-6">
-            <h1 className="text-2xl font-bold mb-2">Model Context Protocol (MCP) Server Directory</h1>
+            <h1 className="text-2xl font-bold mb-2">MCP Server Directory: Find Your Ideal MCP Server</h1>
             <p className="text-gray-600 mb-4">
-              A comprehensive directory of MCP servers that enable AI models to securely interact with local and remote resources.
+              Browse our comprehensive directory of MCP servers to find the perfect tools for enhancing your AI models. Compare MCP servers by category, features, and GitHub stats to make the best choice for your specific AI integration needs.
             </p>
             <div className="flex flex-wrap items-center gap-2">
               <a href="https://github.com/topics/mcp-server" className="inline-flex items-center text-primary hover:underline">
@@ -95,18 +95,18 @@ export default function Home({ openServerModal }: HomeProps) {
           <div className="bg-gradient-to-r from-purple-600 to-indigo-600 rounded-lg shadow-md p-6 mb-6 text-white">
             <div className="flex flex-col md:flex-row items-center justify-between">
               <div className="mb-4 md:mb-0 md:mr-6">
-                <h2 className="text-xl md:text-2xl font-bold mb-2">Want to use MCP with Claude?</h2>
+                <h2 className="text-xl md:text-2xl font-bold mb-2">Set Up Your MCP Server with Claude</h2>
                 <p className="text-white/90 mb-2">
-                  Learn how to install and configure MCP servers with Claude's desktop application to unlock powerful AI capabilities.
+                  Learn how to install and configure the best MCP servers with Claude's desktop application to unlock powerful AI capabilities and tool integrations.
                 </p>
                 <div className="flex items-center text-white/80">
                   <i className="fas fa-check-circle mr-2"></i>
-                  <span>Step-by-step installation guide</span>
+                  <span>Complete MCP server installation guide</span>
                 </div>
               </div>
               <Link href="/claude-mcp-guide" className="bg-white text-indigo-600 hover:bg-indigo-50 px-6 py-2 rounded-md font-medium transition-colors duration-200 flex items-center whitespace-nowrap">
                 <i className="fas fa-book-open mr-2"></i>
-                View Installation Guide
+                MCP Server Setup Guide
                 <i className="fas fa-arrow-right ml-2"></i>
               </Link>
             </div>

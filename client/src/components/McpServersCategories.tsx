@@ -62,12 +62,12 @@ const McpServersCategories = () => {
 
   return (
     <div className="bg-white rounded-lg shadow-sm p-6 mt-6">
-      <h2 className="text-xl font-bold mb-4">MCP Server Categories</h2>
+      <h2 className="text-xl font-bold mb-4">MCP Server Categories & Types</h2>
       <p className="text-gray-600 mb-6">
-        Model Context Protocol (MCP) enables AI models to securely interact with local and remote resources through standardized server implementations.
+        Model Context Protocol (MCP) servers enable AI models to securely interact with local and remote resources. Our directory lists a wide variety of MCP servers across numerous categories to help you find the perfect MCP server implementation for your needs.
       </p>
 
-      <h3 className="text-lg font-semibold mb-3">Supported Clients</h3>
+      <h3 className="text-lg font-semibold mb-3">MCP Server-Compatible Clients</h3>
       <div className="flex flex-wrap gap-3 mb-6">
         {supportedClients.map((client) => (
           <div key={client.name} className="flex items-center bg-gray-50 rounded-full px-3 py-1 text-sm">
@@ -79,7 +79,7 @@ const McpServersCategories = () => {
 
       <Separator className="my-4" />
 
-      <h3 className="text-lg font-semibold mb-3">Categories</h3>
+      <h3 className="text-lg font-semibold mb-3">MCP Server Categories</h3>
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 mb-6">
         {categories.map((category) => (
           <div key={category.key} className="flex items-center bg-gray-50 rounded-md px-3 py-2">
@@ -91,7 +91,7 @@ const McpServersCategories = () => {
 
       <Separator className="my-4" />
 
-      <h3 className="text-lg font-semibold mb-3">Popular Servers</h3>
+      <h3 className="text-lg font-semibold mb-3">Popular MCP Servers by Category</h3>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {Object.entries(highlightedServers).map(([category, servers]) => {
           const categoryInfo = categories.find(cat => cat.key === category);
