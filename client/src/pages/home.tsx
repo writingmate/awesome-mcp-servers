@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
+import { Link } from "wouter";
 import { Server } from "@shared/schema";
 import CategorySidebar from "@/components/CategorySidebar";
 import FilterBar from "@/components/FilterBar";
@@ -79,13 +80,34 @@ export default function Home({ openServerModal }: HomeProps) {
                 <i className="fab fa-github mr-1"></i> GitHub Repository
               </a>
               <span className="text-gray-400">•</span>
-              <a href="#" className="inline-flex items-center text-primary hover:underline">
+              <a href="https://modelcontextprotocol.io/docs" className="inline-flex items-center text-primary hover:underline">
                 <i className="fas fa-book mr-1"></i> Documentation
               </a>
               <span className="text-gray-400">•</span>
               <a href="https://discord.gg/mcp" className="inline-flex items-center text-primary hover:underline">
                 <i className="fab fa-discord mr-1"></i> Discord Community
               </a>
+            </div>
+          </div>
+          
+          {/* Claude MCP Guide Banner */}
+          <div className="bg-gradient-to-r from-purple-600 to-indigo-600 rounded-lg shadow-md p-6 mb-6 text-white">
+            <div className="flex flex-col md:flex-row items-center justify-between">
+              <div className="mb-4 md:mb-0 md:mr-6">
+                <h2 className="text-xl md:text-2xl font-bold mb-2">Want to use MCP with Claude?</h2>
+                <p className="text-white/90 mb-2">
+                  Learn how to install and configure MCP servers with Claude's desktop application to unlock powerful AI capabilities.
+                </p>
+                <div className="flex items-center text-white/80">
+                  <i className="fas fa-check-circle mr-2"></i>
+                  <span>Step-by-step installation guide</span>
+                </div>
+              </div>
+              <Link href="/claude-mcp-guide" className="bg-white text-indigo-600 hover:bg-indigo-50 px-6 py-2 rounded-md font-medium transition-colors duration-200 flex items-center whitespace-nowrap">
+                <i className="fas fa-book-open mr-2"></i>
+                View Installation Guide
+                <i className="fas fa-arrow-right ml-2"></i>
+              </Link>
             </div>
           </div>
 

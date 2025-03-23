@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import Category from "@/pages/category";
+import ClaudeMcpGuide from "@/pages/claude-mcp-guide";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { ServerModal } from "@/components/ServerModal";
@@ -37,6 +38,10 @@ function Router() {
           <Route 
             path="/category/:slug" 
             component={(params) => <Category slug={params.slug} openServerModal={openServerModal} />} 
+          />
+          <Route 
+            path="/claude-mcp-guide" 
+            component={ClaudeMcpGuide} 
           />
           <Route component={NotFound} />
         </Switch>

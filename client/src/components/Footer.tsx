@@ -14,6 +14,7 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold mb-4">Resources</h3>
             <ul className="space-y-2 text-sm">
+              <li><Link href="/claude-mcp-guide" className="text-gray-600 hover:text-primary">Claude MCP Installation Guide</Link></li>
               <li><a href="https://modelcontextprotocol.io/docs" className="text-gray-600 hover:text-primary">MCP Documentation</a></li>
               <li><a href="https://modelcontextprotocol.io/guides/getting-started" className="text-gray-600 hover:text-primary">Getting Started Guide</a></li>
               <li><a href="https://modelcontextprotocol.io/specification" className="text-gray-600 hover:text-primary">MCP Protocol Specification</a></li>

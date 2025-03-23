@@ -26,6 +26,9 @@ const Header = () => {
           </Link>
           <div className="hidden md:flex ml-6 space-x-1">
             <Link href="/" className="px-3 py-2 rounded-md text-sm font-medium text-primary hover:bg-light">Home</Link>
+            <Link href="/claude-mcp-guide" className="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:bg-light">
+              <i className="fas fa-book-open mr-1"></i> Claude MCP Guide
+            </Link>
             <a href="https://github.com/modelcontextprotocol/awesome-mcp-servers" className="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:bg-light">GitHub</a>
             <a href="https://discord.gg/mcp" className="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:bg-light">Community</a>
           </div>
