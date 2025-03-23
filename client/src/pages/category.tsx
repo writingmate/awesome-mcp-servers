@@ -116,8 +116,8 @@ export default function Category({ slug, openServerModal }: CategoryProps) {
             </h2>
             <p id="category-description" className="text-gray-600">
               {filteredServers.length === 0 
-                ? "No servers found in this category with the current filters." 
-                : `Showing ${filteredServers.length} servers in this category.`}
+                ? "No MCP servers found in this category with the current filters. Try adjusting your search criteria to discover compatible MCP servers." 
+                : `Showing ${filteredServers.length} MCP servers in this category. These specialized MCP servers are optimized for ${category?.name.toLowerCase() || ''} operations.`}
             </p>
           </div>
 
@@ -148,8 +148,8 @@ export default function Category({ slug, openServerModal }: CategoryProps) {
             </div>
           ) : (
             <div className="bg-white rounded-lg shadow-sm p-6 text-center">
-              <h3 className="text-lg font-medium text-gray-700">No servers found</h3>
-              <p className="text-gray-600">Try adjusting your search or filters</p>
+              <h3 className="text-lg font-medium text-gray-700">No MCP Servers Found</h3>
+              <p className="text-gray-600">Try adjusting your search criteria or filters to discover MCP servers in this category</p>
             </div>
           )}
 

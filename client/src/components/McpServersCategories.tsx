@@ -122,7 +122,7 @@ const McpServersCategories = () => {
           className="text-primary hover:underline inline-flex items-center"
         >
           <i className="fab fa-github mr-1"></i>
-          View full list of MCP servers on GitHub
+          Explore official Awesome MCP Servers directory on GitHub
         </a>
       </div>
     </div>

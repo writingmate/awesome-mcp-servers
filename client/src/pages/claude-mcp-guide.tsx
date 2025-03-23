@@ -19,7 +19,7 @@ export default function ClaudeMcpGuide() {
         </div>
         
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-3xl md:text-4xl font-bold mb-6">Installing MCP in Claude</h1>
+          <h1 className="text-3xl md:text-4xl font-bold mb-6">Installing MCP Servers with Claude</h1>
           
           <div className="bg-blue-50 border-l-4 border-blue-500 p-4 mb-8">
             <div className="flex">
@@ -35,10 +35,10 @@ export default function ClaudeMcpGuide() {
           </div>
           
           <div className="prose prose-lg max-w-none">
-            <h2>What is MCP in Claude?</h2>
+            <h2>What are MCP Servers for Claude?</h2>
             <p>
-              The Model Context Protocol (MCP) allows Claude to connect with external tools and access local resources on your device. 
-              This integration enhances Claude's capabilities by enabling it to:
+              Model Context Protocol (MCP) servers allow Claude to connect with external tools and access local resources on your device. 
+              These specialized MCP server implementations enhance Claude's capabilities by enabling it to:
             </p>
             
             <ul>
@@ -122,10 +122,10 @@ export default function ClaudeMcpGuide() {
               </div>
             </div>
             
-            <h2>Step 4: Start the MCP Server</h2>
+            <h2>Step 4: Launch Your MCP Server</h2>
             <p>
-              After installation, you need to start the MCP server. The exact command depends on the server you installed,
-              but most servers can be started with a simple command:
+              After installation, you need to start your MCP server process. The exact command depends on which MCP server implementation you installed,
+              but most MCP servers can be launched with a simple command:
             </p>
             
             <div className="bg-gray-800 text-white p-4 rounded-md mb-4 overflow-x-auto">
@@ -174,10 +174,10 @@ export default function ClaudeMcpGuide() {
               </div>
             </div>
             
-            <h2>Step 6: Using MCP Features in Claude</h2>
+            <h2>Step 6: Using MCP Server Features in Claude</h2>
             <p>
-              Once connected, you can take advantage of the MCP features by simply asking Claude to perform
-              tasks using the available tools. For example:
+              Once connected to an MCP server, you can take advantage of the specialized MCP server features by simply asking Claude to perform
+              tasks using the available tools provided by the MCP server. For example:
             </p>
             
             <div className="bg-white rounded-lg shadow-sm p-4 mb-4">
@@ -245,7 +245,7 @@ export default function ClaudeMcpGuide() {
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <Link href="/">
               <Button variant="outline">
-                <i className="fas fa-arrow-left mr-2"></i> Back to Directory
+                <i className="fas fa-arrow-left mr-2"></i> Back to MCP Server Directory
               </Button>
             </Link>
             <a href="https://github.com/modelcontextprotocol/awesome-mcp-servers" target="_blank" rel="noopener noreferrer">
