@@ -48,13 +48,17 @@ export async function registerRoutes(app: Express): Promise<Server> {
       if (sortBy && typeof sortBy === 'string') {
         switch (sortBy) {
           case 'popular':
-            servers.sort((a, b) => b.stars - a.stars);
+            servers.sort((a, b) => {
+              const starsA = a.stars || 0;
+              const starsB = b.stars || 0;
+              return starsB - starsA;
+            });
             break;
           case 'newest':
             // Simple sorting based on updatedAt text
             servers.sort((a, b) => {
               // Parse days/weeks from text like "Updated X days ago"
-              const getTimeValue = (text?: string) => {
+              const getTimeValue = (text: string | null) => {
                 if (!text) return Number.MAX_SAFE_INTEGER;
                 
                 const days = text.match(/(\d+) day/);
@@ -73,7 +77,11 @@ export async function registerRoutes(app: Express): Promise<Server> {
             break;
           default:
             // Default to sort by stars
-            servers.sort((a, b) => b.stars - a.stars);
+            servers.sort((a, b) => {
+              const starsA = a.stars || 0;
+              const starsB = b.stars || 0;
+              return starsB - starsA;
+            });
         }
       }
       

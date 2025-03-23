@@ -1,62 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mcpdirectory.example.com/</loc>
-    <lastmod>2024-07-01</lastmod>
-    <changefreq>daily</changefreq>
+    <loc>https://awesomemcpserver.com/</loc>
+    <lastmod>2025-03-23</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://mcpdirectory.example.com/claude-mcp-guide</loc>
-    <lastmod>2024-07-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://awesomemcpserver.com/claude-mcp-guide</loc>
+    <lastmod>2025-03-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mcpdirectory.example.com/category/browser-automation</loc>
-    <lastmod>2024-07-01</lastmod>
+    <loc>https://awesomemcpserver.com/category/browser-automation</loc>
+    <lastmod>2025-03-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mcpdirectory.example.com/category/art-culture</loc>
-    <lastmod>2024-07-01</lastmod>
+    <loc>https://awesomemcpserver.com/category/art-culture</loc>
+    <lastmod>2025-03-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mcpdirectory.example.com/category/cloud-platforms</loc>
-    <lastmod>2024-07-01</lastmod>
+    <loc>https://awesomemcpserver.com/category/cloud-platforms</loc>
+    <lastmod>2025-03-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mcpdirectory.example.com/category/command-line</loc>
-    <lastmod>2024-07-01</lastmod>
+    <loc>https://awesomemcpserver.com/category/command-line</loc>
+    <lastmod>2025-03-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mcpdirectory.example.com/category/communication</loc>
-    <lastmod>2024-07-01</lastmod>
+    <loc>https://awesomemcpserver.com/category/communication</loc>
+    <lastmod>2025-03-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mcpdirectory.example.com/category/customer-data-platforms</loc>
-    <lastmod>2024-07-01</lastmod>
+    <loc>https://awesomemcpserver.com/category/databases</loc>
+    <lastmod>2025-03-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mcpdirectory.example.com/category/databases</loc>
-    <lastmod>2024-07-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mcpdirectory.example.com/category/developer-tools</loc>
-    <lastmod>2024-07-01</lastmod>
+    <loc>https://awesomemcpserver.com/category/developer-tools</loc>
+    <lastmod>2025-03-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

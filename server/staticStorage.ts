@@ -45,7 +45,17 @@ export class StaticStorage implements IStorage {
     console.warn('Create operation attempted on a static site. Data not saved.');
     // Generate a mock ID (in a real implementation, this would be saved to the data files)
     const id = Math.max(...servers.map(s => s.id), 0) + 1;
-    const server: Server = { ...insertServer, id };
+    // Ensure all required fields are present
+    const server: Server = { 
+      ...insertServer, 
+      id,
+      os: insertServer.os || null,
+      isOfficial: insertServer.isOfficial || null,
+      stars: insertServer.stars || null,
+      forks: insertServer.forks || null,
+      updatedAt: insertServer.updatedAt || null,
+      tags: insertServer.tags || null
+    };
     return server;
   }
   
@@ -63,7 +73,11 @@ export class StaticStorage implements IStorage {
     console.warn('Create operation attempted on a static site. Data not saved.');
     // Generate a mock ID (in a real implementation, this would be saved to the data files)
     const id = Math.max(...categories.map(c => c.id), 0) + 1;
-    const category: Category = { ...insertCategory, id };
+    const category: Category = { 
+      ...insertCategory, 
+      id,
+      count: insertCategory.count || null 
+    };
     return category;
   }
 }

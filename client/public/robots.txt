@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mcpdirectory.example.com/sitemap.xml
+Sitemap: https://awesomemcpserver.com/sitemap.xml

@@ -1,159 +1,96 @@
-# MCP Server Directory
+# Awesome MCP Servers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![MCP Server Directory](https://img.shields.io/badge/MCP-Server_Directory-5865F2?style=for-the-badge)
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/modelcontextprotocol/awesome-mcp-servers)
+[![English](https://img.shields.io/badge/English-Click-yellow)](README.md)
+[![Discord](https://img.shields.io/discord/1312302100125843476?logo=discord&label=discord)](https://modelcontextprotocol.io/discord)
 
-A comprehensive, SEO-optimized web directory of Model Context Protocol (MCP) servers organized by category with powerful search and filtering capabilities.
+A curated list of awesome Model Context Protocol (MCP) servers.
 
-[View Live Demo](https://awesomemcpserver.com)
+* [What is MCP?](#what-is-mcp)
+* [Clients](#clients)
+* [Server Implementations](#server-implementations)
+* [Tutorials](#tutorials)
+* [Community](#community)
 
-## 📋 Table of Contents
+## What is MCP?
 
-- [Overview](#overview)
-- [Features](#features)
-- [MCP Server Categories](#mcp-server-categories)
-- [Supported Clients](#supported-clients)
-- [Installation Guide](#installation-guide)
-- [Technology Stack](#technology-stack)
-- [Screenshot](#screenshot)
-- [Contributing](#contributing)
-- [License](#license)
+[MCP](https://modelcontextprotocol.io/) is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations. This list focuses on production-ready and experimental MCP servers that extend AI capabilities through file access, database connections, API integrations, and other contextual services.
 
-## 🔍 Overview
+## Clients
 
-The MCP Server Directory is a comprehensive resource designed to help users discover, compare, and learn about various Model Context Protocol (MCP) servers. MCP enables AI models to securely interact with local and remote resources through standardized server implementations.
+Explore applications that support MCP integrations:
+* [Claude Desktop App](https://claude.ai/download) - Full support for all MCP features
+* [Continue](https://github.com/continuedev/continue) - Open-source AI code assistant with MCP support
+* [Cursor](https://cursor.com) - AI code editor with tool support
+* And many more at [modelcontextprotocol.io/clients](https://modelcontextprotocol.io/clients)
 
-Whether you're looking for file system integrations, database connectors, or API adapters, this directory makes it easy to find the right MCP server for your needs.
+## Server Implementations
 
-## ✨ Features
+> [!NOTE]
+> Browse our [web-based directory](https://awesomemcpserver.com) for an interactive experience.
 
-- **Categorized Listings**: Browse servers by language, scope, and type
-- **Powerful Filtering**: Filter servers by language, operating system, scope, and more
-- **Search Functionality**: Find specific servers quickly with keyword search
-- **Detailed Information**: View comprehensive information about each server
-- **SEO Optimized**: Enhanced metadata, sitemap.xml, and robots.txt for better discoverability
-- **Responsive Design**: Works great on desktop, tablet, and mobile devices
-- **Claude MCP Guide**: Step-by-step installation guide for Claude users
+### Legend
 
-## 🗂️ MCP Server Categories
-
-The directory organizes MCP servers into the following categories:
+* 🎖️ – official implementation
+* Programming language
+  * 🐍 – Python codebase
+  * 📇 – TypeScript codebase
+  * 🏎️ – Go codebase
+  * 🦀 – Rust codebase
+  * #️⃣ - C# Codebase
+  * ☕ - Java codebase
+* Scope
+  * ☁️ - Cloud Service
+  * 🏠 - Local Service
+* Operating system
+  * 🍎 – For macOS
+  * 🪟 – For Windows
+  * 🐧 - For Linux
 
 ### Browser Automation
-- [server-puppeteer](https://awesomemcpserver.com/server/1) - Puppeteer-based browser automation for MCP
-- [mcp-server-youtube-transcript](https://awesomemcpserver.com/server/2) - YouTube transcript extraction server
 
-### Cloud Platforms
-- [mcp-server-cloudflare](https://awesomemcpserver.com/server/3) - Cloudflare Workers integration for MCP
-- [mcp-k8s-go](https://awesomemcpserver.com/server/4) - Kubernetes Go implementation for MCP
+Web content access and automation capabilities. Enables searching, scraping, and processing web content in AI-friendly formats.
 
-### Command Line
-- [mcp-server-commands](https://awesomemcpserver.com/server/5) - Execute system commands via MCP
-
-### Communication
-- [server-slack](https://awesomemcpserver.com/server/6) - Slack integration for MCP
+- [@modelcontextprotocol/server-puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer) 📇 🏠 - Browser automation for web scraping and interaction
+- [@kimtaeyoon83/mcp-server-youtube-transcript](https://github.com/kimtaeyoon83/mcp-server-youtube-transcript) 📇 ☁️ - Fetch YouTube subtitles and transcripts for AI analysis
 
 ### Art & Culture
-- [rijksmuseum-mcp](https://awesomemcpserver.com/server/7) - Access Rijksmuseum API via MCP
+
+Access and explore art collections, cultural heritage, and museum databases. Enables AI models to search and analyze artistic and cultural content.
+
+- [r-huijts/rijksmuseum-mcp](https://github.com/r-huijts/rijksmuseum-mcp) 📇 ☁️ - Rijksmuseum API integration for artwork search, details, and collections
+
+### Cloud Platforms
+
+Cloud platform service integration. Enables management and interaction with cloud infrastructure and services.
+
+- [Cloudflare MCP Server](https://github.com/cloudflare/mcp-server-cloudflare) 🎖️ 📇 ☁️ - Integration with Cloudflare services including Workers, KV, R2, and D1
+- [Kubernetes MCP Server](https://github.com/strowk/mcp-k8s-go) 🏎️ ☁️/🏠 - Kubernetes cluster operations through MCP
+
+### Command Line
+
+Run commands, capture output and otherwise interact with shells and command line tools.
+
+- [g0t4/mcp-server-commands](https://github.com/g0t4/mcp-server-commands) 📇 🏠 - Run any command with `run_command` and `run_script` tools
+
+### Communication
+
+Integration with communication platforms for message management and channel operations. Enables AI models to interact with team communication tools.
+
+- [@modelcontextprotocol/server-slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) 📇 ☁️ - Slack workspace integration for channel management and messaging
 
 ### Databases
-- [mcp-server-sqlite](https://awesomemcpserver.com/server/8) - SQLite database integration for MCP
-- [pgvector-mcp-server](https://awesomemcpserver.com/server/9) - PostgreSQL pgvector integration for MCP
 
-#### Additional Categories
-- Customer Data Platforms
-- Developer Tools
-- File Systems
-- Version Control
-- Cloud Storage
-- Monitoring
-- Search & Web
-- Location Services
-- Marketing
-- Note Taking
-- Workflow Automation
-- System Automation
-- Social Media
-- Finance
-- Research & Data
-- AI Services
-- Virtualization
-- Data Visualization
-- Identity
+Secure database access with schema inspection capabilities. Enables querying and analyzing data with configurable security controls including read-only access.
 
-## 💻 Supported Clients
+- [SQLite database integration](https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite) 🐍 🏠 - SQLite database access for local data storage and querying
+- [PostgreSQL with pgvector](https://github.com/pgvector/pgvector-mcp-server) 🏎️ ☁️ - PostgreSQL with pgvector extension for vector embeddings and similarity search
 
-MCP servers are compatible with a growing number of clients:
+## Tutorials
 
-- Claude Desktop
-- Zed Editor
-- Sourcegraph Cody
-- Continue
-- GPT Computer Assistant
-- LibreChat
-- Cursor
-- Enconvo
-- Goose
+* [Model Context Protocol (MCP) Quickstart](https://modelcontextprotocol.io/docs/quickstart)
+* [Claude MCP Installation Guide](https://awesomemcpserver.com/claude-mcp-guide)
 
-## 📥 Installation Guide
+## Community
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/awesomemcpserver.git
-   cd awesomemcpserver
-   ```
-
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-3. Set up the database:
-   ```bash
-   npm run db:push
-   ```
-
-4. Start the development server:
-   ```bash
-   npm run dev
-   ```
-
-5. Open your browser and navigate to `http://localhost:5000`
-
-## 🛠️ Technology Stack
-
-- **Frontend**: React, TypeScript, TailwindCSS, ShadcnUI
-- **Backend**: Express.js, Node.js
-- **Database**: PostgreSQL with Drizzle ORM
-- **State Management**: TanStack Query (React Query)
-- **Routing**: Wouter
-- **Styling**: TailwindCSS with ShadcnUI components
-
-## 📸 Screenshot
-
-![MCP Server Directory Screenshot](https://path-to-your-screenshot.png) <!-- Add a screenshot of your app here -->
-
-## 👥 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-Made with ❤️ | Visit [awesomemcpserver.com](https://awesomemcpserver.com)
-
----
-
-## Special Thanks
-
-- [Model Context Protocol](https://modelcontextprotocol.io/) for creating the MCP standard
-- [Awesome MCP Servers](https://github.com/modelcontextprotocol/awesome-mcp-servers) for curating the initial list of servers
+* [Official MCP Website](https://modelcontextprotocol.io)
+* [Discord Server](https://modelcontextprotocol.io/discord)
