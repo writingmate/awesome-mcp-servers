@@ -5,7 +5,7 @@
 
 A comprehensive, SEO-optimized web directory of Model Context Protocol (MCP) servers organized by category with powerful search and filtering capabilities.
 
-[View Live Demo](https://your-website-url.com) <!-- Replace with your actual website URL -->
+[View Live Demo](https://awesomemcpserver.com)
 
 ## 📋 Table of Contents
 
@@ -79,8 +79,8 @@ MCP servers are compatible with a growing number of clients:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/mcp-server-directory.git
-   cd mcp-server-directory
+   git clone https://github.com/yourusername/awesomemcpserver.git
+   cd awesomemcpserver
    ```
 
 2. Install dependencies:
@@ -129,7 +129,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-Made with ❤️ by [Your Name](https://your-personal-website.com)
+Made with ❤️ | Visit [awesomemcpserver.com](https://awesomemcpserver.com)
 
 ---
 
