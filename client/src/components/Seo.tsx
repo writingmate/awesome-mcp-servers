@@ -1,0 +1,66 @@
+import { Helmet } from 'react-helmet-async';
+
+interface SeoProps {
+  title: string;
+  description: string;
+  canonicalUrl?: string;
+  ogType?: string;
+  ogImage?: string;
+}
+
+const Seo = ({
+  title,
+  description,
+  canonicalUrl = 'https://mcpdirectory.example.com',
+  ogType = 'website',
+  ogImage = 'https://mcpdirectory.example.com/images/og-image.jpg',
+}: SeoProps) => {
+  return (
+    <Helmet>
+      {/* Basic metadata */}
+      <title>{title}</title>
+      <meta name="description" content={description} />
+      <link rel="canonical" href={canonicalUrl} />
+      
+      {/* Open Graph / Facebook */}
+      <meta property="og:type" content={ogType} />
+      <meta property="og:url" content={canonicalUrl} />
+      <meta property="og:title" content={title} />
+      <meta property="og:description" content={description} />
+      <meta property="og:image" content={ogImage} />
+      
+      {/* Twitter */}
+      <meta property="twitter:card" content="summary_large_image" />
+      <meta property="twitter:url" content={canonicalUrl} />
+      <meta property="twitter:title" content={title} />
+      <meta property="twitter:description" content={description} />
+      <meta property="twitter:image" content={ogImage} />
+      
+      {/* Add structured data for search engines */}
+      <script type="application/ld+json">
+        {JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          'name': 'MCP Directory',
+          'url': 'https://mcpdirectory.example.com',
+          'description': 'A comprehensive directory of Model Context Protocol (MCP) servers for AI model integrations and extensions.',
+          'publisher': {
+            '@type': 'Organization',
+            'name': 'MCP Directory',
+            'logo': {
+              '@type': 'ImageObject',
+              'url': 'https://mcpdirectory.example.com/logo.png'
+            }
+          },
+          'potentialAction': {
+            '@type': 'SearchAction',
+            'target': 'https://mcpdirectory.example.com/search?q={search_term_string}',
+            'query-input': 'required name=search_term_string'
+          }
+        })}
+      </script>
+    </Helmet>
+  );
+};
+
+export default Seo;

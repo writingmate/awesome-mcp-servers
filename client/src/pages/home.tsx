@@ -1,0 +1,152 @@
+import { useState } from "react";
+import { useQuery } from "@tanstack/react-query";
+import { Server } from "@shared/schema";
+import CategorySidebar from "@/components/CategorySidebar";
+import FilterBar from "@/components/FilterBar";
+import ServerCard from "@/components/ServerCard";
+import Pagination from "@/components/Pagination";
+import Seo from "@/components/Seo";
+import { useServerFilter } from "@/hooks/use-servers";
+
+interface HomeProps {
+  openServerModal: (server: Server) => void;
+}
+
+export default function Home({ openServerModal }: HomeProps) {
+  const [currentPage, setCurrentPage] = useState(1);
+  const [search, setSearch] = useState("");
+  const [activeCategory, setActiveCategory] = useState("all");
+  const [activeFilter, setActiveFilter] = useState("all");
+  const [sortOption, setSortOption] = useState("popular");
+  
+  const itemsPerPage = 9;
+
+  // Fetch all servers
+  const { data: servers = [], isLoading } = useQuery({
+    queryKey: ["/api/servers"],
+  });
+  
+  // Apply filters to servers
+  const filteredServers = useServerFilter(servers, {
+    search,
+    category: activeCategory,
+    filter: activeFilter,
+    sort: sortOption
+  });
+  
+  // Paginate servers
+  const paginatedServers = filteredServers.slice(
+    (currentPage - 1) * itemsPerPage,
+    currentPage * itemsPerPage
+  );
+  
+  const totalPages = Math.ceil(filteredServers.length / itemsPerPage);
+  
+  // Get the current category's name and description
+  const categoryTitle = activeCategory === "all" 
+    ? "All Servers" 
+    : activeCategory.split("-").map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
+  
+  const categoryDescription = activeCategory === "all"
+    ? "Showing all available MCP servers across all categories."
+    : filteredServers.length > 0
+      ? `Showing ${filteredServers.length} ${categoryTitle} servers.`
+      : "No servers found in this category.";
+
+  return (
+    <>
+      <Seo
+        title="MCP Directory - Model Context Protocol Servers"
+        description="A comprehensive directory of Model Context Protocol (MCP) servers for AI model integrations and extensions."
+      />
+      
+      <div className="flex flex-col md:flex-row">
+        {/* Sidebar */}
+        <CategorySidebar 
+          activeCategory={activeCategory}
+          onCategoryChange={setActiveCategory}
+        />
+        
+        {/* Main Content */}
+        <div className="flex-1">
+          <div className="bg-white rounded-lg shadow-sm p-6 mb-6">
+            <h1 className="text-2xl font-bold mb-2">Model Context Protocol (MCP) Server Directory</h1>
+            <p className="text-gray-600 mb-4">
+              A comprehensive directory of MCP servers that enable AI models to securely interact with local and remote resources.
+            </p>
+            <div className="flex flex-wrap items-center gap-2">
+              <a href="https://github.com/modelcontextprotocol/awesome-mcp-servers" className="inline-flex items-center text-primary hover:underline">
+                <i className="fab fa-github mr-1"></i> GitHub Repository
+              </a>
+              <span className="text-gray-400">•</span>
+              <a href="#" className="inline-flex items-center text-primary hover:underline">
+                <i className="fas fa-book mr-1"></i> Documentation
+              </a>
+              <span className="text-gray-400">•</span>
+              <a href="https://discord.gg/mcp" className="inline-flex items-center text-primary hover:underline">
+                <i className="fab fa-discord mr-1"></i> Discord Community
+              </a>
+            </div>
+          </div>
+
+          {/* Filter and Sort Controls */}
+          <FilterBar 
+            activeFilter={activeFilter}
+            onFilterChange={setActiveFilter}
+            sortOption={sortOption}
+            onSortChange={setSortOption}
+          />
+
+          {/* Category Header */}
+          <div id="category-header" className="mb-4">
+            <h2 className="text-xl font-bold mb-2">
+              {categoryTitle} <span className="text-gray-500 text-lg font-normal">({filteredServers.length})</span>
+            </h2>
+            <p id="category-description" className="text-gray-600">{categoryDescription}</p>
+          </div>
+
+          {/* Server Cards */}
+          {isLoading ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
+              {[...Array(6)].map((_, i) => (
+                <div key={i} className="bg-white rounded-lg shadow-sm p-6 animate-pulse">
+                  <div className="h-4 bg-gray-200 rounded w-3/4 mb-4"></div>
+                  <div className="h-3 bg-gray-200 rounded w-full mb-2"></div>
+                  <div className="h-3 bg-gray-200 rounded w-5/6 mb-4"></div>
+                  <div className="flex gap-1 mb-3">
+                    <div className="h-5 w-16 bg-gray-200 rounded"></div>
+                    <div className="h-5 w-16 bg-gray-200 rounded"></div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          ) : filteredServers.length > 0 ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
+              {paginatedServers.map((server) => (
+                <ServerCard 
+                  key={server.id} 
+                  server={server} 
+                  onClick={() => openServerModal(server)} 
+                />
+              ))}
+            </div>
+          ) : (
+            <div className="bg-white rounded-lg shadow-sm p-6 text-center">
+              <h3 className="text-lg font-medium text-gray-700">No servers found</h3>
+              <p className="text-gray-600">Try adjusting your search or filters</p>
+            </div>
+          )}
+
+          {/* Pagination */}
+          {filteredServers.length > itemsPerPage && (
+            <Pagination
+              currentPage={currentPage}
+              totalPages={totalPages}
+              onPageChange={setCurrentPage}
+            />
+          )}
+        </div>
+      </div>
+    </>
+  );
+}
