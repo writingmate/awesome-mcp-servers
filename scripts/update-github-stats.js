@@ -110,20 +110,30 @@ function makeGitHubRequest(owner, repo) {
 }
 
 // Main function to update GitHub stats
-async function updateGitHubStats() {
+// Takes an optional start and end index to process a subset of servers
+async function updateGitHubStats(startIndex = 0, endIndex = -1) {
   try {
     // Load servers data
     const serversData = JSON.parse(fs.readFileSync(serversFilePath, 'utf8'));
     
+    // If endIndex is -1 or greater than array length, set it to array length
+    if (endIndex === -1 || endIndex >= serversData.length) {
+      endIndex = serversData.length;
+    }
+    
+    // Create a slice of servers to process
+    const serversToProcess = serversData.slice(startIndex, endIndex);
+    
     console.log(`Loaded ${serversData.length} servers from data file`);
+    console.log(`Processing servers ${startIndex} to ${endIndex - 1}`);
     console.log('Starting to fetch GitHub stats...');
     
     // Keep track of the number of updated repositories
     let updatedCount = 0;
     let errorCount = 0;
     
-    // Process each server
-    for (const server of serversData) {
+    // Process each server in the slice
+    for (const server of serversToProcess) {
       const repoUrl = server.repoUrl;
       
       // Skip non-GitHub URLs or placeholder URLs
@@ -154,13 +164,21 @@ async function updateGitHubStats() {
         console.error(`Error updating ${server.name}: ${error.message}`);
         errorCount++;
       }
+      
+      // Update the server in the full data array
+      const serverIndex = serversData.findIndex(s => s.name === server.name);
+      if (serverIndex !== -1) {
+        serversData[serverIndex] = server;
+      }
+      
+      // Save updated data back to file after each server
+      // This ensures we don't lose progress if the script is interrupted
+      fs.writeFileSync(serversFilePath, JSON.stringify(serversData, null, 2), 'utf8');
     }
-    
-    // Save updated data back to file
-    fs.writeFileSync(serversFilePath, JSON.stringify(serversData, null, 2), 'utf8');
     
     console.log('\nSummary:');
     console.log(`Total servers: ${serversData.length}`);
+    console.log(`Processed: ${serversToProcess.length}`);
     console.log(`Updated: ${updatedCount}`);
     console.log(`Errors: ${errorCount}`);
     console.log(`Updated data saved to ${serversFilePath}`);
@@ -170,9 +188,14 @@ async function updateGitHubStats() {
   }
 }
 
+// Get command line arguments (start and end index)
+const args = process.argv.slice(2);
+const startIndex = parseInt(args[0]) || 0;
+const endIndex = parseInt(args[1]) || startIndex + 5; // Process 5 servers by default
+
 // Run the script
 console.log('Starting GitHub stats update script...');
-updateGitHubStats().then(() => {
+updateGitHubStats(startIndex, endIndex).then(() => {
   console.log('GitHub stats update completed');
 }).catch(error => {
   console.error(`GitHub stats update failed: ${error.message}`);

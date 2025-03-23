@@ -1,1 +1,380 @@
-[{"name":"server-puppeteer","repoUrl":"https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer","description":"Browser automation for web scraping and interaction","category":"browser-automation","language":"typescript","scope":"local","os":"all","isOfficial":true,"stars":152,"forks":24,"updatedAt":"Updated 2 days ago","tags":["Web Scraping","Automation"],"id":1},{"name":"mcp-server-youtube-transcript","repoUrl":"https://github.com/kimtaeyoon83/mcp-server-youtube-transcript","description":"Fetch YouTube subtitles and transcripts for AI analysis","category":"browser-automation","language":"typescript","scope":"cloud","os":"all","isOfficial":false,"stars":43,"forks":7,"updatedAt":"Updated 5 days ago","tags":["YouTube","Transcripts"],"id":2},{"name":"mcp-server-cloudflare","repoUrl":"https://github.com/cloudflare/mcp-server-cloudflare","description":"Integration with Cloudflare services including Workers, KV, R2, and D1","category":"cloud-platforms","language":"typescript","scope":"cloud","os":"all","isOfficial":true,"stars":211,"forks":32,"updatedAt":"Updated 1 day ago","tags":["Cloudflare","Infrastructure"],"id":3},{"name":"mcp-k8s-go","repoUrl":"https://github.com/strowk/mcp-k8s-go","description":"Kubernetes cluster operations through MCP","category":"cloud-platforms","language":"go","scope":"both","os":"all","isOfficial":false,"stars":98,"forks":15,"updatedAt":"Updated 1 week ago","tags":["Kubernetes","Container"],"id":4},{"name":"mcp-server-commands","repoUrl":"https://github.com/g0t4/mcp-server-commands","description":"Run any command with run_command and run_script tools","category":"command-line","language":"typescript","scope":"local","os":"all","isOfficial":false,"stars":76,"forks":12,"updatedAt":"Updated 4 days ago","tags":["Command Line","Shell"],"id":5},{"name":"server-slack","repoUrl":"https://github.com/modelcontextprotocol/servers/tree/main/src/slack","description":"Slack workspace integration for channel management and messaging","category":"communication","language":"typescript","scope":"cloud","os":"all","isOfficial":true,"stars":124,"forks":18,"updatedAt":"Updated 3 days ago","tags":["Slack","Messaging"],"id":6},{"name":"rijksmuseum-mcp","repoUrl":"https://github.com/r-huijts/rijksmuseum-mcp","description":"Rijksmuseum API integration for artwork search, details, and collections","category":"art-culture","language":"typescript","scope":"cloud","os":"all","isOfficial":false,"stars":32,"forks":4,"updatedAt":"Updated 2 weeks ago","tags":["Museum","Art"],"id":7},{"name":"sqlite-mcp-server","repoUrl":"https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite","description":"SQLite database operations with built-in analysis features","category":"databases","language":"typescript","scope":"local","os":"all","isOfficial":true,"stars":96,"forks":12,"updatedAt":"Updated 5 days ago","tags":["SQLite","Database"],"id":8},{"name":"clickhouse-mcp","repoUrl":"https://github.com/ClickHouse/mcp-clickhouse","description":"ClickHouse database integration with schema inspection and query capabilities","category":"databases","language":"python","scope":"cloud","os":"all","isOfficial":true,"stars":83,"forks":14,"updatedAt":"Updated 3 days ago","tags":["ClickHouse","Database"],"id":9},{"name":"fireproof-mcp-server","repoUrl":"https://github.com/fireproof-storage/mcp-database-server","description":"Fireproof ledger database with multi-user sync","category":"databases","language":"typescript","scope":"cloud","os":"all","isOfficial":false,"stars":45,"forks":8,"updatedAt":"Updated 2 weeks ago","tags":["NoSQL","Sync"],"id":10},{"name":"bigquery-mcp-server","repoUrl":"https://github.com/LucasHild/mcp-server-bigquery","description":"BigQuery database integration with schema inspection and query capabilities","category":"databases","language":"python","scope":"cloud","os":"all","isOfficial":false,"stars":62,"forks":11,"updatedAt":"Updated 1 week ago","tags":["BigQuery","Cloud"],"id":11},{"name":"postgresql-mcp-server","repoUrl":"https://github.com/modelcontextprotocol/servers/tree/main/src/postgres","description":"PostgreSQL database integration with schema inspection and query capabilities","category":"databases","language":"typescript","scope":"cloud","os":"all","isOfficial":true,"stars":118,"forks":22,"updatedAt":"Updated 1 week ago","tags":["PostgreSQL","SQL"],"id":12},{"name":"neon-mcp-server","repoUrl":"https://github.com/neondatabase/mcp-server-neon","description":"Neon MCP Server for natural language interactions with Neon databases","category":"databases","language":"typescript","scope":"cloud","os":"all","isOfficial":true,"stars":75,"forks":13,"updatedAt":"Updated 2 weeks ago","tags":["Neon","PostgreSQL"],"id":13},{"name":"qdrant-mcp-server","repoUrl":"https://github.com/qdrant/mcp-server-qdrant","description":"A Qdrant MCP server for keeping and retrieving memories in the Qdrant vector search engine","category":"databases","language":"rust","scope":"cloud","os":"all","isOfficial":true,"stars":89,"forks":17,"updatedAt":"Updated 1 week ago","tags":["Vector DB","Qdrant"],"id":14},{"name":"mongodb-mcp-server","repoUrl":"https://github.com/kiliczsh/mcp-mongo-server","description":"A Model Context Protocol Server for querying and analyzing MongoDB collections","category":"databases","language":"typescript","scope":"cloud","os":"all","isOfficial":false,"stars":53,"forks":9,"updatedAt":"Updated 2 weeks ago","tags":["MongoDB","NoSQL"],"id":15},{"name":"filesystem-mcp-server","repoUrl":"https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem","description":"Direct local file system access","category":"file-systems","language":"typescript","scope":"local","os":"all","isOfficial":true,"stars":142,"forks":28,"updatedAt":"Updated 3 days ago","tags":["File System","Local"],"id":16},{"name":"github-mcp-server","repoUrl":"https://github.com/modelcontextprotocol/servers/tree/main/src/github","description":"GitHub API integration for repository management, PRs, issues, and more","category":"version-control","language":"typescript","scope":"cloud","os":"all","isOfficial":true,"stars":167,"forks":32,"updatedAt":"Updated 1 week ago","tags":["GitHub","Git"],"id":17},{"name":"gitlab-mcp-server","repoUrl":"https://github.com/modelcontextprotocol/servers/tree/main/src/gitlab","description":"GitLab platform integration for project management and CI/CD operations","category":"version-control","language":"typescript","scope":"cloud","os":"all","isOfficial":true,"stars":113,"forks":21,"updatedAt":"Updated 2 weeks ago","tags":["GitLab","Version Control"],"id":18},{"name":"git-mcp-server","repoUrl":"https://github.com/modelcontextprotocol/servers/tree/main/src/git","description":"Direct Git repository operations including reading, searching, and analyzing local repositories","category":"version-control","language":"typescript","scope":"local","os":"all","isOfficial":true,"stars":139,"forks":25,"updatedAt":"Updated 1 week ago","tags":["Git","Local"],"id":19},{"name":"google-drive-mcp-server","repoUrl":"https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive","description":"Google Drive integration for file access, search, and management","category":"cloud-storage","language":"typescript","scope":"cloud","os":"all","isOfficial":true,"stars":128,"forks":24,"updatedAt":"Updated 2 weeks ago","tags":["Google Drive","Cloud Storage"],"id":20},{"name":"linear-mcp-server","repoUrl":"https://github.com/jerhadf/linear-mcp-server","description":"Linear MCP Server. Provides integration with Linear's issue tracking system through MCP.","category":"communication","language":"typescript","scope":"cloud","os":"all","isOfficial":false,"stars":67,"forks":11,"updatedAt":"Updated 3 weeks ago","tags":["Linear","Issue Tracking"],"id":21}]
+[
+  {
+    "name": "server-puppeteer",
+    "repoUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer",
+    "description": "Browser automation for web scraping and interaction",
+    "category": "browser-automation",
+    "language": "typescript",
+    "scope": "local",
+    "os": "all",
+    "isOfficial": true,
+    "stars": 23511,
+    "forks": 2424,
+    "updatedAt": "Updated today",
+    "tags": [
+      "Web Scraping",
+      "Automation"
+    ],
+    "id": 1
+  },
+  {
+    "name": "mcp-server-youtube-transcript",
+    "repoUrl": "https://github.com/kimtaeyoon83/mcp-server-youtube-transcript",
+    "description": "Fetch YouTube subtitles and transcripts for AI analysis",
+    "category": "browser-automation",
+    "language": "typescript",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": false,
+    "stars": 77,
+    "forks": 14,
+    "updatedAt": "Updated today",
+    "tags": [
+      "YouTube",
+      "Transcripts"
+    ],
+    "id": 2
+  },
+  {
+    "name": "mcp-server-cloudflare",
+    "repoUrl": "https://github.com/cloudflare/mcp-server-cloudflare",
+    "description": "Integration with Cloudflare services including Workers, KV, R2, and D1",
+    "category": "cloud-platforms",
+    "language": "typescript",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": true,
+    "stars": 945,
+    "forks": 60,
+    "updatedAt": "Updated today",
+    "tags": [
+      "Cloudflare",
+      "Infrastructure"
+    ],
+    "id": 3
+  },
+  {
+    "name": "mcp-k8s-go",
+    "repoUrl": "https://github.com/strowk/mcp-k8s-go",
+    "description": "Kubernetes cluster operations through MCP",
+    "category": "cloud-platforms",
+    "language": "go",
+    "scope": "both",
+    "os": "all",
+    "isOfficial": false,
+    "stars": 123,
+    "forks": 15,
+    "updatedAt": "Updated today",
+    "tags": [
+      "Kubernetes",
+      "Container"
+    ],
+    "id": 4
+  },
+  {
+    "name": "mcp-server-commands",
+    "repoUrl": "https://github.com/g0t4/mcp-server-commands",
+    "description": "Run any command with run_command and run_script tools",
+    "category": "command-line",
+    "language": "typescript",
+    "scope": "local",
+    "os": "all",
+    "isOfficial": false,
+    "stars": 89,
+    "forks": 15,
+    "updatedAt": "Updated today",
+    "tags": [
+      "Command Line",
+      "Shell"
+    ],
+    "id": 5
+  },
+  {
+    "name": "server-slack",
+    "repoUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/slack",
+    "description": "Slack workspace integration for channel management and messaging",
+    "category": "communication",
+    "language": "typescript",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": true,
+    "stars": 23511,
+    "forks": 2424,
+    "updatedAt": "Updated today",
+    "tags": [
+      "Slack",
+      "Messaging"
+    ],
+    "id": 6
+  },
+  {
+    "name": "rijksmuseum-mcp",
+    "repoUrl": "https://github.com/r-huijts/rijksmuseum-mcp",
+    "description": "Rijksmuseum API integration for artwork search, details, and collections",
+    "category": "art-culture",
+    "language": "typescript",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": false,
+    "stars": 25,
+    "forks": 6,
+    "updatedAt": "Updated today",
+    "tags": [
+      "Museum",
+      "Art"
+    ],
+    "id": 7
+  },
+  {
+    "name": "sqlite-mcp-server",
+    "repoUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite",
+    "description": "SQLite database operations with built-in analysis features",
+    "category": "databases",
+    "language": "typescript",
+    "scope": "local",
+    "os": "all",
+    "isOfficial": true,
+    "stars": 23511,
+    "forks": 2424,
+    "updatedAt": "Updated today",
+    "tags": [
+      "SQLite",
+      "Database"
+    ],
+    "id": 8
+  },
+  {
+    "name": "clickhouse-mcp",
+    "repoUrl": "https://github.com/ClickHouse/mcp-clickhouse",
+    "description": "ClickHouse database integration with schema inspection and query capabilities",
+    "category": "databases",
+    "language": "python",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": true,
+    "stars": 105,
+    "forks": 20,
+    "updatedAt": "Updated today",
+    "tags": [
+      "ClickHouse",
+      "Database"
+    ],
+    "id": 9
+  },
+  {
+    "name": "fireproof-mcp-server",
+    "repoUrl": "https://github.com/fireproof-storage/mcp-database-server",
+    "description": "Fireproof ledger database with multi-user sync",
+    "category": "databases",
+    "language": "typescript",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": false,
+    "stars": 11,
+    "forks": 4,
+    "updatedAt": "Updated 1 week ago",
+    "tags": [
+      "NoSQL",
+      "Sync"
+    ],
+    "id": 10
+  },
+  {
+    "name": "bigquery-mcp-server",
+    "repoUrl": "https://github.com/LucasHild/mcp-server-bigquery",
+    "description": "BigQuery database integration with schema inspection and query capabilities",
+    "category": "databases",
+    "language": "python",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": false,
+    "stars": 29,
+    "forks": 5,
+    "updatedAt": "Updated 2 days ago",
+    "tags": [
+      "BigQuery",
+      "Cloud"
+    ],
+    "id": 11
+  },
+  {
+    "name": "postgresql-mcp-server",
+    "repoUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/postgres",
+    "description": "PostgreSQL database integration with schema inspection and query capabilities",
+    "category": "databases",
+    "language": "typescript",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": true,
+    "stars": 23511,
+    "forks": 2424,
+    "updatedAt": "Updated today",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ],
+    "id": 12
+  },
+  {
+    "name": "neon-mcp-server",
+    "repoUrl": "https://github.com/neondatabase-labs/mcp-server-neon",
+    "description": "Neon MCP Server for natural language interactions with Neon databases",
+    "category": "databases",
+    "language": "typescript",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": true,
+    "stars": null,
+    "forks": null,
+    "updatedAt": null,
+    "tags": [
+      "Neon",
+      "PostgreSQL"
+    ],
+    "id": 13
+  },
+  {
+    "name": "qdrant-mcp-server",
+    "repoUrl": "https://github.com/qdrant/mcp-server-qdrant",
+    "description": "A Qdrant MCP server for keeping and retrieving memories in the Qdrant vector search engine",
+    "category": "databases",
+    "language": "rust",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": true,
+    "stars": 270,
+    "forks": 38,
+    "updatedAt": "Updated today",
+    "tags": [
+      "Vector DB",
+      "Qdrant"
+    ],
+    "id": 14
+  },
+  {
+    "name": "mongodb-mcp-server",
+    "repoUrl": "https://github.com/kiliczsh/mcp-mongo-server",
+    "description": "A Model Context Protocol Server for querying and analyzing MongoDB collections",
+    "category": "databases",
+    "language": "typescript",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": false,
+    "stars": 56,
+    "forks": 8,
+    "updatedAt": "Updated today",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ],
+    "id": 15
+  },
+  {
+    "name": "filesystem-mcp-server",
+    "repoUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+    "description": "Direct local file system access",
+    "category": "file-systems",
+    "language": "typescript",
+    "scope": "local",
+    "os": "all",
+    "isOfficial": true,
+    "stars": 23512,
+    "forks": 2424,
+    "updatedAt": "Updated today",
+    "tags": [
+      "File System",
+      "Local"
+    ],
+    "id": 16
+  },
+  {
+    "name": "github-mcp-server",
+    "repoUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/github",
+    "description": "GitHub API integration for repository management, PRs, issues, and more",
+    "category": "version-control",
+    "language": "typescript",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": true,
+    "stars": 23512,
+    "forks": 2424,
+    "updatedAt": "Updated today",
+    "tags": [
+      "GitHub",
+      "Git"
+    ],
+    "id": 17
+  },
+  {
+    "name": "gitlab-mcp-server",
+    "repoUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/gitlab",
+    "description": "GitLab platform integration for project management and CI/CD operations",
+    "category": "version-control",
+    "language": "typescript",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": true,
+    "stars": 23512,
+    "forks": 2424,
+    "updatedAt": "Updated today",
+    "tags": [
+      "GitLab",
+      "Version Control"
+    ],
+    "id": 18
+  },
+  {
+    "name": "git-mcp-server",
+    "repoUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+    "description": "Direct Git repository operations including reading, searching, and analyzing local repositories",
+    "category": "version-control",
+    "language": "typescript",
+    "scope": "local",
+    "os": "all",
+    "isOfficial": true,
+    "stars": 23512,
+    "forks": 2424,
+    "updatedAt": "Updated today",
+    "tags": [
+      "Git",
+      "Local"
+    ],
+    "id": 19
+  },
+  {
+    "name": "google-drive-mcp-server",
+    "repoUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive",
+    "description": "Google Drive integration for file access, search, and management",
+    "category": "cloud-storage",
+    "language": "typescript",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": true,
+    "stars": 23512,
+    "forks": 2424,
+    "updatedAt": "Updated today",
+    "tags": [
+      "Google Drive",
+      "Cloud Storage"
+    ],
+    "id": 20
+  },
+  {
+    "name": "linear-mcp-server",
+    "repoUrl": "https://github.com/jerhadf/linear-mcp-server",
+    "description": "Linear MCP Server. Provides integration with Linear's issue tracking system through MCP.",
+    "category": "communication",
+    "language": "typescript",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": false,
+    "stars": 185,
+    "forks": 36,
+    "updatedAt": "Updated today",
+    "tags": [
+      "Linear",
+      "Issue Tracking"
+    ],
+    "id": 21
+  }
+]
