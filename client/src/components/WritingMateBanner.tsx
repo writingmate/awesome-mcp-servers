@@ -7,7 +7,7 @@ const WritingMateBanner = () => {
   if (!isVisible) return null;
 
   return (
-    <div className="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-3 px-4 relative">
+    <div className="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-4 px-4 relative z-10">
       <div className="container mx-auto flex flex-col md:flex-row justify-between items-center">
         <div className="flex flex-col md:flex-row items-center mb-3 md:mb-0">
           <div className="flex items-center mb-2 md:mb-0 md:mr-4">
@@ -18,9 +18,14 @@ const WritingMateBanner = () => {
             />
             <span className="font-bold text-lg">WritingMate.ai</span>
           </div>
-          <p className="text-sm md:text-base text-center md:text-left">
-            All-in-one generative AI platform with 40+ models including GPT-4o, Claude 3, and DALL-E 3
-          </p>
+          <div className="text-sm md:text-base text-center md:text-left">
+            <p className="mb-1">
+              All-in-one generative AI platform with 40+ models including GPT-4o, Claude 3, and DALL-E 3
+            </p>
+            <p className="text-white/80 text-xs md:text-sm">
+              Create images, compare models, organize prompts, and chat with files. Professional plan from $19.99/month.
+            </p>
+          </div>
         </div>
         <div className="flex items-center">
           <Button 

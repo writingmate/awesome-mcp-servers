@@ -29,7 +29,6 @@ function Router() {
 
   return (
     <div className="min-h-screen flex flex-col bg-gray-50">
-      <WritingMateBanner />
       <Header />
       <main className="flex-grow container mx-auto px-4 py-6">
         <Switch>
@@ -48,6 +47,7 @@ function Router() {
           <Route component={NotFound} />
         </Switch>
       </main>
+      <WritingMateBanner />
       <Footer />
       <ServerModal 
         server={selectedServer} 

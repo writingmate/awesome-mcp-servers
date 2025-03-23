@@ -7,6 +7,7 @@ import FilterBar from "@/components/FilterBar";
 import ServerCard from "@/components/ServerCard";
 import Pagination from "@/components/Pagination";
 import Seo from "@/components/Seo";
+import McpServersCategories from "@/components/McpServersCategories";
 import { useServerFilter } from "@/hooks/use-servers";
 
 interface CategoryProps {
@@ -150,6 +151,9 @@ export default function Category({ slug, openServerModal }: CategoryProps) {
               onPageChange={setCurrentPage}
             />
           )}
+          
+          {/* MCP Servers Categories */}
+          <McpServersCategories />
         </div>
       </div>
     </>
