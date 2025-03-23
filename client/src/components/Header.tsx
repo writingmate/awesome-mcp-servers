@@ -22,15 +22,15 @@ const Header = () => {
             <svg className="h-8 w-8 text-primary mr-2" fill="currentColor" viewBox="0 0 24 24">
               <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
             </svg>
-            <span className="text-xl font-semibold text-dark">MCP Directory</span>
+            <span className="text-xl font-semibold text-dark">MCP Server Directory</span>
           </Link>
           <div className="hidden md:flex ml-6 space-x-1">
-            <Link href="/" className="px-3 py-2 rounded-md text-sm font-medium text-primary hover:bg-light">Home</Link>
+            <Link href="/" className="px-3 py-2 rounded-md text-sm font-medium text-primary hover:bg-light">MCP Server List</Link>
             <Link href="/claude-mcp-guide" className="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:bg-light">
-              <i className="fas fa-book-open mr-1"></i> Claude MCP Guide
+              <i className="fas fa-book-open mr-1"></i> Claude MCP Server Guide
             </Link>
-            <a href="https://github.com/modelcontextprotocol/awesome-mcp-servers" className="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:bg-light">GitHub</a>
-            <a href="https://discord.gg/mcp" className="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:bg-light">Community</a>
+            <a href="https://github.com/modelcontextprotocol/awesome-mcp-servers" className="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:bg-light">MCP GitHub</a>
+            <a href="https://discord.gg/mcp" className="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:bg-light">MCP Community</a>
           </div>
         </div>
         <div className="w-full md:w-auto">
