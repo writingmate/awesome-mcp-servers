@@ -38,7 +38,7 @@ function Router() {
           />
           <Route 
             path="/category/:slug" 
-            component={(params) => <Category slug={params.slug} openServerModal={openServerModal} />} 
+            component={(params: any) => <Category slug={params.params.slug} openServerModal={openServerModal} />} 
           />
           <Route 
             path="/claude-mcp-guide" 
