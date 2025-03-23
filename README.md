@@ -90,6 +90,33 @@ Secure database access with schema inspection capabilities. Enables querying and
 * [Model Context Protocol (MCP) Quickstart](https://modelcontextprotocol.io/docs/quickstart)
 * [Claude MCP Installation Guide](https://awesomemcpserver.com/claude-mcp-guide)
 
+## Development
+
+### Maintenance Scripts
+
+The project includes scripts to help maintain server data quality:
+
+* **GitHub Stats Update**: Fetches stars, forks, and update times from GitHub repositories
+  ```bash
+  node scripts/update-github-stats.js
+  ```
+
+* **Category Count Update**: Updates category counts based on server distribution
+  ```bash
+  node scripts/update-category-counts.js
+  ```
+
+* To run both scripts in sequence:
+  ```bash
+  node scripts/update-github-stats.js && node scripts/update-category-counts.js
+  ```
+
+Note: GitHub API requests are rate-limited. For higher limits, set a GitHub token:
+```bash
+export GITHUB_TOKEN=your_github_token_here
+node scripts/update-github-stats.js
+```
+
 ## Community
 
 * [Official MCP Website](https://modelcontextprotocol.io)
