@@ -24,7 +24,17 @@ export default function Category({ slug, openServerModal }: CategoryProps) {
   const itemsPerPage = 9;
 
   // Fetch category
-  const { data: categoryData, isLoading: categoryLoading, error: categoryError } = useQuery({
+  const { data: categoryData, isLoading: categoryLoading, error: categoryError } = useQuery<{
+    servers: Server[],
+    category: {
+      id: number;
+      name: string;
+      description: string;
+      slug: string;
+      icon: string;
+      count: number | null;
+    }
+  }>({
     queryKey: [`/api/categories/${slug}`],
   });
 

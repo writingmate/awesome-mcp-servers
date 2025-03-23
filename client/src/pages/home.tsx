@@ -24,12 +24,12 @@ export default function Home({ openServerModal }: HomeProps) {
   const itemsPerPage = 9;
 
   // Fetch all servers
-  const { data: servers = [], isLoading } = useQuery({
+  const { data: servers = [], isLoading } = useQuery<Server[]>({
     queryKey: ["/api/servers"],
   });
   
   // Apply filters to servers
-  const filteredServers = useServerFilter(servers, {
+  const filteredServers = useServerFilter(servers as Server[], {
     search,
     category: activeCategory,
     filter: activeFilter,
