@@ -66,8 +66,9 @@ export default function Category({ slug, openServerModal }: CategoryProps) {
     <>
       {category && (
         <Seo
-          title={`${category.name} MCP Servers - MCP Directory`}
-          description={category.description}
+          title={`${category.name} MCP Servers - Best Model Context Protocol Implementations`}
+          description={`Discover optimized ${category.name.toLowerCase()} MCP servers for your AI applications. Browse and compare performance, features, and compatibility of these Model Context Protocol server implementations.`}
+          canonicalUrl={`https://awesomemcpserver.com/category/${slug}`}
         />
       )}
       
@@ -81,7 +82,7 @@ export default function Category({ slug, openServerModal }: CategoryProps) {
         <div className="flex-1">
           <div className="bg-white rounded-lg shadow-sm p-6 mb-6">
             <h1 className="text-2xl font-bold mb-2">
-              {categoryLoading ? "Loading..." : category?.name || "Category"}
+              {categoryLoading ? "Loading..." : `${category?.name || "Category"} MCP Servers`}
             </h1>
             <p className="text-gray-600 mb-4">
               {categoryLoading ? "Loading description..." : category?.description}

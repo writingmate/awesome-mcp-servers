@@ -11,15 +11,16 @@ interface SeoProps {
 const Seo = ({
   title,
   description,
-  canonicalUrl = 'https://mcpdirectory.example.com',
+  canonicalUrl = 'https://awesomemcpserver.com',
   ogType = 'website',
-  ogImage = 'https://mcpdirectory.example.com/images/og-image.jpg',
+  ogImage = '/og-image.png',
 }: SeoProps) => {
   return (
     <Helmet>
       {/* Basic metadata */}
       <title>{title}</title>
       <meta name="description" content={description} />
+      <meta name="keywords" content="MCP server, Model Context Protocol, AI tools, MCP directory, Claude MCP, server implementation, AI integration" />
       <link rel="canonical" href={canonicalUrl} />
       
       {/* Open Graph / Facebook */}
@@ -41,20 +42,21 @@ const Seo = ({
         {JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'WebSite',
-          'name': 'MCP Directory',
-          'url': 'https://mcpdirectory.example.com',
-          'description': 'A comprehensive directory of Model Context Protocol (MCP) servers for AI model integrations and extensions.',
+          'name': 'Awesome MCP Servers Directory',
+          'url': 'https://awesomemcpserver.com',
+          'description': 'A comprehensive directory of Model Context Protocol (MCP) servers for AI applications. Find, compare and choose the perfect MCP server implementation for your AI integrations.',
+          'keywords': 'MCP server, Model Context Protocol, AI tools, MCP directory, Claude MCP, server implementation, AI integration',
           'publisher': {
             '@type': 'Organization',
-            'name': 'MCP Directory',
+            'name': 'Awesome MCP Servers',
             'logo': {
               '@type': 'ImageObject',
-              'url': 'https://mcpdirectory.example.com/logo.png'
+              'url': 'https://awesomemcpserver.com/icon.svg'
             }
           },
           'potentialAction': {
             '@type': 'SearchAction',
-            'target': 'https://mcpdirectory.example.com/search?q={search_term_string}',
+            'target': 'https://awesomemcpserver.com/?q={search_term_string}',
             'query-input': 'required name=search_term_string'
           }
         })}
