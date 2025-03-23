@@ -11,11 +11,6 @@ const WritingMateBanner = () => {
       <div className="container mx-auto flex flex-col md:flex-row justify-between items-center">
         <div className="flex flex-col md:flex-row items-center mb-3 md:mb-0">
           <div className="flex items-center mb-2 md:mb-0 md:mr-4">
-            <img 
-              src="https://writingmate.ai/favicon.ico" 
-              alt="WritingMate.ai" 
-              className="w-8 h-8 mr-2 rounded-md"
-            />
             <span className="font-bold text-lg">WritingMate.ai</span>
           </div>
           <div className="text-sm md:text-base text-center md:text-left">
