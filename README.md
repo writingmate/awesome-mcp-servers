@@ -39,17 +39,38 @@ Whether you're looking for file system integrations, database connectors, or API
 
 The directory organizes MCP servers into the following categories:
 
+### Browser Automation
+- [server-puppeteer](https://awesomemcpserver.com/server/1) - Puppeteer-based browser automation for MCP
+- [mcp-server-youtube-transcript](https://awesomemcpserver.com/server/2) - YouTube transcript extraction server
+
+### Cloud Platforms
+- [mcp-server-cloudflare](https://awesomemcpserver.com/server/3) - Cloudflare Workers integration for MCP
+- [mcp-k8s-go](https://awesomemcpserver.com/server/4) - Kubernetes Go implementation for MCP
+
+### Command Line
+- [mcp-server-commands](https://awesomemcpserver.com/server/5) - Execute system commands via MCP
+
+### Communication
+- [server-slack](https://awesomemcpserver.com/server/6) - Slack integration for MCP
+
+### Art & Culture
+- [rijksmuseum-mcp](https://awesomemcpserver.com/server/7) - Access Rijksmuseum API via MCP
+
+### Databases
+- [mcp-server-sqlite](https://awesomemcpserver.com/server/8) - SQLite database integration for MCP
+- [pgvector-mcp-server](https://awesomemcpserver.com/server/9) - PostgreSQL pgvector integration for MCP
+
+#### Additional Categories
+- Customer Data Platforms
+- Developer Tools
 - File Systems
 - Version Control
 - Cloud Storage
-- Databases
-- Communication
 - Monitoring
 - Search & Web
 - Location Services
 - Marketing
 - Note Taking
-- Cloud Platforms
 - Workflow Automation
 - System Automation
 - Social Media
@@ -57,7 +78,6 @@ The directory organizes MCP servers into the following categories:
 - Research & Data
 - AI Services
 - Virtualization
-- Development Tools
 - Data Visualization
 - Identity
 
