@@ -224,9 +224,9 @@
     "scope": "cloud",
     "os": "all",
     "isOfficial": true,
-    "stars": null,
-    "forks": null,
-    "updatedAt": null,
+    "stars": 122,
+    "forks": 13,
+    "updatedAt": "Updated today",
     "tags": [
       "Neon",
       "PostgreSQL"
