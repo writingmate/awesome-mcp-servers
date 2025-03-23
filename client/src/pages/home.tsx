@@ -77,8 +77,8 @@ export default function Home({ openServerModal }: HomeProps) {
               A comprehensive directory of MCP servers that enable AI models to securely interact with local and remote resources.
             </p>
             <div className="flex flex-wrap items-center gap-2">
-              <a href="https://github.com/modelcontextprotocol/awesome-mcp-servers" className="inline-flex items-center text-primary hover:underline">
-                <i className="fab fa-github mr-1"></i> GitHub Repository
+              <a href="https://github.com/topics/mcp-server" className="inline-flex items-center text-primary hover:underline">
+                <i className="fab fa-github mr-1"></i> GitHub Topic
               </a>
               <span className="text-gray-400">•</span>
               <a href="https://modelcontextprotocol.io/docs" className="inline-flex items-center text-primary hover:underline">

@@ -87,11 +87,11 @@ export default function Category({ slug, openServerModal }: CategoryProps) {
               {categoryLoading ? "Loading description..." : category?.description}
             </p>
             <div className="flex flex-wrap items-center gap-2">
-              <a href="https://github.com/modelcontextprotocol/awesome-mcp-servers" className="inline-flex items-center text-primary hover:underline">
-                <i className="fab fa-github mr-1"></i> GitHub Repository
+              <a href="https://github.com/topics/mcp-server" className="inline-flex items-center text-primary hover:underline">
+                <i className="fab fa-github mr-1"></i> GitHub Topic
               </a>
               <span className="text-gray-400">•</span>
-              <a href="#" className="inline-flex items-center text-primary hover:underline">
+              <a href="https://modelcontextprotocol.io/docs" className="inline-flex items-center text-primary hover:underline">
                 <i className="fas fa-book mr-1"></i> Documentation
               </a>
               <span className="text-gray-400">•</span>
