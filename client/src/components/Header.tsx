@@ -30,7 +30,7 @@ const Header = () => {
               <i className="fas fa-book-open mr-1"></i> Claude MCP Server Guide
             </Link>
             <a href="https://github.com/modelcontextprotocol/awesome-mcp-servers" className="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:bg-light">MCP GitHub</a>
-            <a href="https://discord.gg/mcp" className="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:bg-light">MCP Community</a>
+            <a href="https://discord.com/invite/6p8VbTGEHU" className="px-3 py-2 rounded-md text-sm font-medium text-gray-600 hover:bg-light">MCP Community</a>
           </div>
         </div>
         <div className="w-full md:w-auto">

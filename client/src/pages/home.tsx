@@ -86,7 +86,7 @@ export default function Home({ openServerModal }: HomeProps) {
                 <i className="fas fa-book mr-1"></i> Documentation
               </a>
               <span className="text-gray-400">•</span>
-              <a href="https://discord.gg/mcp" className="inline-flex items-center text-primary hover:underline">
+              <a href="https://discord.com/invite/6p8VbTGEHU" className="inline-flex items-center text-primary hover:underline">
                 <i className="fab fa-discord mr-1"></i> Discord Community
               </a>
             </div>
