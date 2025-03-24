@@ -25,7 +25,7 @@ const Footer = () => {
             <h3 className="text-lg font-semibold mb-4">Community</h3>
             <ul className="space-y-2 text-sm">
               <li><a href="https://github.com/modelcontextprotocol/awesome-mcp-servers" className="text-gray-600 hover:text-primary">GitHub Repository</a></li>
-              <li><a href="https://discord.gg/mcp" className="text-gray-600 hover:text-primary">Discord Community</a></li>
+              <li><a href="https://discord.com/invite/6p8VbTGEHU" className="text-gray-600 hover:text-primary">Discord Community</a></li>
               <li><a href="https://www.reddit.com/r/mcp/" className="text-gray-600 hover:text-primary">Reddit Community</a></li>
               <li><a href="https://twitter.com/mcpprotocol" className="text-gray-600 hover:text-primary">Twitter</a></li>
             </ul>
@@ -51,7 +51,7 @@ const Footer = () => {
             <a href="https://github.com/modelcontextprotocol/awesome-mcp-servers" className="text-gray-500 hover:text-primary">
               <i className="fab fa-github"></i>
             </a>
-            <a href="https://discord.gg/mcp" className="text-gray-500 hover:text-primary">
+            <a href="https://discord.com/invite/6p8VbTGEHU" className="text-gray-500 hover:text-primary">
               <i className="fab fa-discord"></i>
             </a>
             <a href="https://twitter.com/mcpprotocol" className="text-gray-500 hover:text-primary">
