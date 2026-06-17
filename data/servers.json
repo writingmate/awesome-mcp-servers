@@ -36,6 +36,26 @@
     "id": 2
   },
   {
+    "name": "Xquik",
+    "repoUrl": "https://github.com/Xquik-dev/x-twitter-scraper",
+    "description": "X/Twitter MCP server for tweet search, profile lookup, media downloads, monitoring, giveaways, and confirmation-gated publishing",
+    "category": "browser-automation",
+    "language": "typescript",
+    "scope": "cloud",
+    "os": "all",
+    "isOfficial": false,
+    "stars": 113,
+    "forks": 9,
+    "updatedAt": "Updated today",
+    "tags": [
+      "X",
+      "Twitter",
+      "Social Media",
+      "Monitoring"
+    ],
+    "id": 22
+  },
+  {
     "name": "mcp-server-cloudflare",
     "repoUrl": "https://github.com/cloudflare/mcp-server-cloudflare",
     "description": "Integration with Cloudflare services including Workers, KV, R2, and D1",
