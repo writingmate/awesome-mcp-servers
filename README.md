@@ -52,6 +52,7 @@ Web content access and automation capabilities. Enables searching, scraping, and
 
 - [@modelcontextprotocol/server-puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer) 📇 🏠 - Browser automation for web scraping and interaction
 - [@kimtaeyoon83/mcp-server-youtube-transcript](https://github.com/kimtaeyoon83/mcp-server-youtube-transcript) 📇 ☁️ - Fetch YouTube subtitles and transcripts for AI analysis
+- [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) 📇 ☁️ - X/Twitter MCP server for tweet search, profile lookup, media downloads, monitoring, giveaways, and confirmation-gated publishing
 
 ### Art & Culture
 

@@ -4,7 +4,7 @@
     "name": "Browser Automation",
     "description": "Web content access and automation capabilities. Enables searching, scraping, and processing web content in AI-friendly formats.",
     "icon": "fa-browser",
-    "count": 2,
+    "count": 3,
     "id": 1
   },
   {
