@@ -77,6 +77,7 @@ Run commands, capture output and otherwise interact with shells and command line
 Integration with communication platforms for message management and channel operations. Enables AI models to interact with team communication tools.
 
 - [@modelcontextprotocol/server-slack](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) 📇 ☁️ - Slack workspace integration for channel management and messaging
+- [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) ☁️ - Batch social media planning, review, scheduling, and publishing through an API and MCP endpoint ([docs](https://app.bulkpublish.com/docs))
 
 ### Databases
 
