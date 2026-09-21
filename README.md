@@ -85,6 +85,13 @@ Secure database access with schema inspection capabilities. Enables querying and
 - [SQLite database integration](https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite) 🐍 🏠 - SQLite database access for local data storage and querying
 - [PostgreSQL with pgvector](https://github.com/pgvector/pgvector-mcp-server) 🏎️ ☁️ - PostgreSQL with pgvector extension for vector embeddings and similarity search
 
+### Data & Business
+
+Company and business intelligence MCP servers.
+
+- [usenetstate/statsnet-mcp](https://github.com/usenetstate/statsnet-mcp) 📇 ☁️ - Background check any company in the world: registration, executives, courts and finances. Remote: `https://statsnet.co/mcp` · Registry: `io.github.usenetstate/statsnet`
+
+
 ## Tutorials
 
 * [Model Context Protocol (MCP) Quickstart](https://modelcontextprotocol.io/docs/quickstart)
